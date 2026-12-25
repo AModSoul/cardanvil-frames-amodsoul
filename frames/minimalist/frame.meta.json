@@ -1,6 +1,6 @@
 {
   "$schema": "../../node_modules/@cardanvil/frame-kit/schema/frame-meta.schema.json",
-  "id": "com.github.card-anvil.minimalist",
+  "id": "com.github.amodsoul.minimalist",
   "entry": "./index.ts",
   "export": "minimalistFrame",
   "author": {
