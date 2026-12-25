@@ -87,6 +87,39 @@ const hairline: Gradient = {
  */
 export const gradients: readonly Gradient[] = [fade, hairline];
 
+/**
+ * The shading behind a planeswalker's text, from the planeswalker PSD's
+ * `Bottom Shading` layer, within 1.3/255: lighter than a card's fade, so the
+ * art shows through to the bottom. It stays put whatever the abilities, as
+ * the PSD's does.
+ */
+const planeswalkerShading: Gradient = {
+  x: 0,
+  y: 2052,
+  width: 3264,
+  height: 2388,
+  color: "#000000",
+  opacity: [
+    { at: 0, opacity: 0 },
+    { at: 0.046, opacity: 0.093 },
+    { at: 0.152, opacity: 0.348 },
+    { at: 0.215, opacity: 0.477 },
+    { at: 0.279, opacity: 0.575 },
+    { at: 0.33, opacity: 0.627 },
+    { at: 0.38, opacity: 0.657 },
+    { at: 0.455, opacity: 0.668 },
+    { at: 0.534, opacity: 0.657 },
+    { at: 0.588, opacity: 0.639 },
+    { at: 1, opacity: 0.639 },
+  ],
+};
+
+/** A planeswalker's: its own shading, and the same hairline. */
+export const planeswalkerGradients: readonly Gradient[] = [
+  planeswalkerShading,
+  hairline,
+];
+
 /** Where a planeswalker's ability dividers run, and where their fade is centered. */
 const DIVIDER = { x: 356, width: 2588, peak: 1650, reach: 1294 };
 
