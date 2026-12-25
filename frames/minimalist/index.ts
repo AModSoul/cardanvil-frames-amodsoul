@@ -9,6 +9,7 @@ import {
 } from "./boxes";
 import trixStdBook from "./fonts/TrixStd-Book.otf";
 import {
+  PT_PALETTE,
   abilityDivider,
   gradients,
   loyaltyBadge,
@@ -59,8 +60,9 @@ const regular: LayoutConfig = {
 };
 
 /**
- * Planeswalkers, with the abilities over the art: no bands behind them. The
- * badges are M15's for now, standing in for the PSD's.
+ * Planeswalkers, with the abilities over the art: no bands behind them. Each
+ * badge is one white outline, painted in the card's color; see `paint.ts` for
+ * the starting loyalty's. Four abilities draw them smaller, as the PSD does.
  */
 const planeswalker: LayoutConfig = {
   boxes: planeswalkerBoxes,
@@ -76,12 +78,19 @@ const planeswalker: LayoutConfig = {
   planeswalkerConfig: {
     abilitySpacing: 0.005,
     separatorHeight: 0,
-    textPaddingX: 196,
-    staticTextPaddingX: 172,
+    textPaddingX: 225,
+    staticTextPaddingX: 201,
     textPaddingRight: 0,
     abilityBacking: false,
     abilityDivider,
     minFontSize: 55,
+    badgeColor: { palette: PT_PALETTE },
+    tallBadgeScale: 0.82,
+    costFontSize: 128,
+    // From the number's center to the badge's, whose point is part of it.
+    plusBadgeOffsetY: -15,
+    minusBadgeOffsetY: 16,
+    zeroBadgeOffsetY: 0,
   },
 };
 
