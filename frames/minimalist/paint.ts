@@ -32,8 +32,8 @@ const HAIRLINE_PALETTE = {
   v: "#6f533d",
 } as const;
 
-/** The P/T symbols' colors, from the PSD's PT Box layers. */
-const PT_PALETTE = {
+/** The P/T symbols' and loyalty badges' colors, from the PSD's PT Box layers. */
+export const PT_PALETTE = {
   ...HAIRLINE_PALETTE,
   r: "#ef3827",
   m: "#ecd379",
@@ -120,8 +120,8 @@ export const loyaltyBadge: TintedImage = {
   src: startingLoyalty,
   x: 2545,
   y: 3869,
-  width: 455,
-  height: 279,
+  width: 454,
+  height: 280,
   color: { palette: PT_PALETTE },
 };
 

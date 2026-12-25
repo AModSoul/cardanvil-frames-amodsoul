@@ -146,11 +146,12 @@ function planeswalkerHeader(shift: number) {
 
 /**
  * The abilities, from just under the hairline below `type` to where the PSD's
- * last section ends, above the footer.
+ * last section ends, above the footer. The badges end 138 px into the box,
+ * which puts them where the PSD has them.
  */
 function abilitiesUnder(type: { y: number }, fontSize: number): TextBox {
   const y = type.y + 137;
-  return { x: 518, y, width: 2392, height: 3990 - y, fontSize, color: "white" };
+  return { x: 489, y, width: 2421, height: 3990 - y, fontSize, color: "white" };
 }
 
 const header = planeswalkerHeader(-160);
