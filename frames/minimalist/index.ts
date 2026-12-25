@@ -13,6 +13,7 @@ import {
   abilityDivider,
   gradients,
   loyaltyBadge,
+  planeswalkerGradients,
   powerToughnessRow,
   rulesSlide,
   tintedImages,
@@ -72,7 +73,7 @@ const planeswalker: LayoutConfig = {
     base: {},
     planeswalker: { plus, minus, zero, startingLoyalty },
   },
-  gradients,
+  gradients: planeswalkerGradients,
   tintedImages: [loyaltyBadge],
   manaSymbols,
   planeswalkerConfig: {
