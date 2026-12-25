@@ -1,0 +1,10 @@
+{
+  "$schema": "../../node_modules/@cardanvil/frame-kit/schema/frame-meta.schema.json",
+  "id": "com.github.amodsoul.universes-beyond",
+  "entry": "./index.ts",
+  "export": "universesBeyondFrame",
+  "author": {
+    "name": "AModSoul"
+  },
+  "license": "CC-BY-4.0"
+}
