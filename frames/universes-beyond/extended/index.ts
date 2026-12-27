@@ -23,6 +23,12 @@ import {
   extendedStationLayoutConfig,
   extendedTransformLayoutConfig,
 } from "./config";
+import {
+  extendedMdfcPlaneswalkerLayoutConfig,
+  extendedOriginTransformPlaneswalkerLayoutConfig,
+  extendedPlaneswalkerLayoutConfig,
+  extendedTransformPlaneswalkerLayoutConfig,
+} from "./planeswalker/config";
 
 const layout = (
   config: LayoutConfig,
@@ -33,7 +39,7 @@ const layout = (
     defaultCollectorInfoBounds,
   );
 
-/** The layouts extended art is printed on, planeswalkers aside. */
+/** The layouts extended art is printed on. */
 export const extendedFrameConfig: Frame["config"] = {
   layouts: {
     normal: layout(extendedNormalLayoutConfig),
@@ -46,6 +52,9 @@ export const extendedFrameConfig: Frame["config"] = {
     normal_station: layout(extendedStationLayoutConfig),
     transform: layout(extendedTransformLayoutConfig),
     modal_dfc: layout(extendedMdfcLayoutConfig),
+    normal_planeswalker: layout(extendedPlaneswalkerLayoutConfig),
+    transform_planeswalker: layout(extendedTransformPlaneswalkerLayoutConfig),
+    modal_dfc_planeswalker: layout(extendedMdfcPlaneswalkerLayoutConfig),
   },
   alternateLayouts: {
     // Named by the Adventure, Omen and Prepare layouts' own settings.
@@ -60,6 +69,12 @@ export const extendedFrameConfig: Frame["config"] = {
     prepare: {
       adventure: layout(extendedPrepareLayoutConfig),
       omen: layout(extendedPrepareLayoutConfig),
+    },
+    // Named for a frame effect: cards that have it are drawn with this.
+    originpwdfc: {
+      transform_planeswalker: layout(
+        extendedOriginTransformPlaneswalkerLayoutConfig,
+      ),
     },
   },
 };
