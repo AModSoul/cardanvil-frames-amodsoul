@@ -43,6 +43,16 @@ as you go.
 `pnpm new-frame` copies `frames/example`, so leave it where it is — it costs you nothing, since a
 private frame never reaches a release. The frame it makes for you is not private; that one ships.
 
+## Design your boxes visually
+
+Open this folder in [Frame Studio](https://github.com/Card-Anvil/frames/releases), a desktop app. It
+shows every frame and layout here, with each box drawn over the real frame art. Drag or resize a
+box, or type in the inspector, and **`boxes.ts` is edited for you**: just the number, with your
+comments and formatting untouched.
+
+Because it writes to your source, start from a clean working tree so `git diff` shows you exactly
+what changed.
+
 ## The coordinate space
 
 Every position in `boxes.ts` is **absolute pixels** on a **3264 × 4440** canvas.
