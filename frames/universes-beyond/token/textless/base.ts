@@ -1,0 +1,12 @@
+export { default as w } from "./w.webp";
+export { default as u } from "./u.webp";
+export { default as b } from "./b.webp";
+export { default as r } from "./r.webp";
+export { default as g } from "./g.webp";
+export { default as m } from "./m.webp";
+export { default as a } from "./a.webp";
+export { default as c } from "./c.webp";
+export { default as c2 } from "./c2.webp";
+// Vehicles print as other artifacts do, and a land with no color as a colorless card.
+export { default as v } from "./a.webp";
+export { default as l } from "./c.webp";
