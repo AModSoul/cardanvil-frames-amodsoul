@@ -332,7 +332,7 @@ const oversizedPrintSize = {
 export const universesBeyondFrame = {
   name: "Universes Beyond",
   description:
-    "The frame of cards from other worlds, for every layout but snow cards and emblems.",
+    "The frame of cards from other worlds, for ordinary cards, planeswalkers, tokens, sagas, double-faced and split cards, and more.",
   previewImage: preview,
   config,
   templateSettings,
