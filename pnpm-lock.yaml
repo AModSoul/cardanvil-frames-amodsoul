@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@cardanvil/frame-kit':
-        specifier: ^0.16.0
-        version: 0.16.0(typescript@6.0.3)(vite@8.4.6(@types/node@24.19.5))(zod@4.6.7)
+        specifier: ^0.18.0
+        version: 0.18.0(typescript@6.0.3)(vite@8.4.6(@types/node@24.19.5))(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: ^24.19.4
@@ -194,8 +194,8 @@ importers:
 
 packages:
 
-  '@cardanvil/frame-kit@0.16.0':
-    resolution: {integrity: sha512-cKI5ZywySyYpXqV60R4zxgkShUprJHjHU3zIvKnLGH2hECROYYfk/SFwZ/fIwlvWHB09/A2zGuXi+4bSfQEllw==}
+  '@cardanvil/frame-kit@0.18.0':
+    resolution: {integrity: sha512-Vs+0sypqrlPlJcMUReI/5Yu32CX2dQG/SrS3Xx+guIDWh0/CiogWKN0aTEl9e5nUkkPZooM4Syp4xABHNJiRYA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -823,7 +823,7 @@ packages:
 
 snapshots:
 
-  '@cardanvil/frame-kit@0.16.0(typescript@6.0.3)(vite@8.4.6(@types/node@24.19.5))(zod@4.6.7)':
+  '@cardanvil/frame-kit@0.18.0(typescript@6.0.3)(vite@8.4.6(@types/node@24.19.5))(zod@4.6.7)':
     dependencies:
       pngjs: 7.0.0
       yazl: 3.3.1
