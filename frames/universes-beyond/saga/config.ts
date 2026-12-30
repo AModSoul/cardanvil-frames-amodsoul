@@ -14,6 +14,8 @@ import * as banner from "./abilities/banner";
 import * as bannerMasks from "./abilities/banner/masks";
 import * as bannerTransform from "./abilities/banner/transform";
 import * as bannerTransformMasks from "./abilities/banner/transform/masks";
+// The regular crown over the regular banner, set where this layout puts them.
+import * as crownNickname from "./crowns/nickname";
 import * as base from "./regular";
 import * as masks from "./regular/masks";
 import * as nyx from "./regular/nyx";
@@ -92,7 +94,11 @@ export const sagaLayoutConfig = {
     base,
     nyx,
     // Saga ships no colorless crown or colorless nyx-insert crown.
-    crown: { base: crowns, nyxInsert: crownNyxInsert },
+    crown: {
+      base: crowns,
+      nickname: crownNickname,
+      nyxInsert: crownNyxInsert,
+    },
     nickname,
     black: blackOverlay,
     titleNyx,
