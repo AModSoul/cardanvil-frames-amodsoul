@@ -300,6 +300,15 @@ const config = {
 const templateSettings = {
   ...defaultSettings,
   ...meldBackSettings,
+  // Not in `defaultSettings`: the Extended Art frame has crowns of its own,
+  // which carry the banner whatever this says.
+  useNicknameCrown: {
+    type: "boolean",
+    label: "Join Nickname Banner To Crown",
+    helperText:
+      "A legendary card's nickname banner is drawn as part of its crown. Off, it is the plain banner under the crown.",
+    defaultValue: true,
+  },
   useNoBorder: {
     type: "boolean",
     label: "No Border",
