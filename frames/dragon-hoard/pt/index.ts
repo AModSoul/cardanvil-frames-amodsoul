@@ -1,14 +1,11 @@
-// A barrel like this *is* an asset set: each export is a frame colour, and the
-// whole module gets wired into `frameAssets.pt` in one go.
-//
-// Export only keys the field accepts. Passing a barrel with extra exports
-// type-checks — excess property checks do not apply to namespace objects — and
-// the extra keys then end up in your frame where nothing can use them.
-export { default as w } from "./w.png";
-export { default as u } from "./u.png";
-export { default as b } from "./b.png";
-export { default as r } from "./r.png";
-export { default as g } from "./g.png";
-export { default as m } from "./m.png";
-export { default as a } from "./a.png";
-export { default as l } from "./L.png";
+export { default as w } from "./w.webp";
+export { default as u } from "./u.webp";
+export { default as b } from "./b.webp";
+export { default as r } from "./r.webp";
+export { default as g } from "./g.webp";
+export { default as m } from "./m.webp";
+export { default as a } from "./a.webp";
+export { default as l } from "./L.webp";
+// Print has no colorless or vehicle frame of its own: both are artifacts.
+export { default as c } from "./a.webp";
+export { default as v } from "./a.webp";

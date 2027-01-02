@@ -20,25 +20,28 @@ export const boxes: CardBoxes = {
   title: { x: 390, y: 420, width: 2540, height: 172, fontSize: 120 },
   type: {
     x: 410,
-    y: 2500,
+    y: 2494,
     width: 2500,
     height: 170,
-    fontSize: 106,
+    fontSize: 100,
     color: "white",
   },
 
-  setSymbol: { x: 2544, y: 2490, width: 300, height: 175 },
+  setSymbol: { x: 2515, y: 2490, width: 300, height: 175 },
 
-  /** Shaped text: opaque pixels of this PNG are the region rules text may
-   * occupy. Each wrapped line hugs the silhouette instead of the plain
-   * rectangle. Same asset as the layer cutout — one PNG, two systems. */
+  /**
+   * Shaped text: the opaque pixels of this PNG are where rules text may go. It is not the
+   * paper's own outline but the curve print's lines start and end on, a little inside it.
+   */
   rules: {
-    x: 260,
-    y: 2780,
-    width: 2720,
-    height: 1130,
-    fontSize: 116,
+    x: 240,
+    y: 2735,
+    width: 2760,
+    height: 1200,
+    fontSize: 112.5,
     mask: wrapMask,
+    // Print sets it from the left, each line starting at the box's curved edge.
+    textAlign: "left",
   },
 
   /** Only drawn on cards that have power and toughness. */
@@ -51,11 +54,8 @@ export const boxes: CardBoxes = {
     color: "white",
   },
 
-  /**
-   * Where the pt frame asset is painted. The pt PNGs are full-canvas overlays
-   * with the badge already positioned, so they anchor at the sheet's origin.
-   */
-  ptImage: { x: 0, y: 0 },
+  /** Where the plate is painted: its art is cut to the plate. */
+  ptImage: { x: 2458, y: 3829 },
 
   /** The artist line and set information along the bottom. */
   collectorInfo: {
