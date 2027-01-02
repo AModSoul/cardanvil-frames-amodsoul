@@ -1,0 +1,10 @@
+export { default as wu } from "./wu.webp";
+export { default as ub } from "./ub.webp";
+export { default as br } from "./br.webp";
+export { default as rg } from "./rg.webp";
+export { default as gw } from "./gw.webp";
+export { default as wb } from "./wb.webp";
+export { default as ur } from "./ur.webp";
+export { default as bg } from "./bg.webp";
+export { default as rw } from "./rw.webp";
+export { default as gu } from "./gu.webp";
