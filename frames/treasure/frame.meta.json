@@ -1,0 +1,10 @@
+{
+  "$schema": "../../node_modules/@cardanvil/frame-kit/schema/frame-meta.schema.json",
+  "id": "com.github.amodsoul.treasure",
+  "entry": "./index.ts",
+  "export": "treasureFrame",
+  "author": {
+    "name": "AModSoul"
+  },
+  "license": "CC-BY-4.0"
+}
