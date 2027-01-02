@@ -1,0 +1,10 @@
+export { default as w } from "./w.webp";
+export { default as u } from "./w.webp";
+export { default as b } from "./w.webp";
+export { default as r } from "./w.webp";
+export { default as g } from "./w.webp";
+export { default as m } from "./w.webp";
+export { default as a } from "./w.webp";
+export { default as l } from "./w.webp";
+export { default as c } from "./w.webp";
+export { default as v } from "./w.webp";
