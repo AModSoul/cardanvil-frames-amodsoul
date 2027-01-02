@@ -1,0 +1,13 @@
+export { default as first } from "./first.webp";
+export { default as firstA } from "./firstA.webp";
+export { default as firstB } from "./firstB.webp";
+export { default as firstC } from "./firstC.webp";
+export { default as firstD } from "./firstD.webp";
+export { default as second } from "./second.webp";
+export { default as secondA } from "./secondA.webp";
+export { default as secondB } from "./secondB.webp";
+export { default as secondC } from "./secondC.webp";
+export { default as secondD } from "./secondD.webp";
+export { default as plate } from "./plate.webp";
+export { default as plateEdge } from "./plateEdge.webp";
+export { default as plateCorner } from "./plateCorner.webp";
