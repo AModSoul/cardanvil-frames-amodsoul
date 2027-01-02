@@ -1,0 +1,14 @@
+export { default as w } from "./w.webp";
+export { default as u } from "./u.webp";
+export { default as b } from "./b.webp";
+export { default as r } from "./r.webp";
+export { default as g } from "./g.webp";
+export { default as m } from "./m.webp";
+export { default as a } from "./a.webp";
+export { default as wRight } from "./wRight.webp";
+export { default as uRight } from "./uRight.webp";
+export { default as bRight } from "./bRight.webp";
+export { default as rRight } from "./rRight.webp";
+export { default as gRight } from "./gRight.webp";
+export { default as mRight } from "./mRight.webp";
+export { default as aRight } from "./aRight.webp";
